@@ -1,79 +1,41 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ayan-hero-static.svg" />
-  <img src="assets/ayan-hero.svg" width="100%" alt="Ayan Majumdar — Full-Stack Developer and DevOps, based in India; React, Node.js and TypeScript. Looking for remote junior full-time roles." />
-</picture>
+<p align="center">
+  <img src="assets/ayan-hero.svg" width="100%" alt="Ayan Majumdar — Full-Stack Developer and DevOps" />
+</p>
 
-## About
+<p align="center">
+  <a href="https://github.com/ayanmajumdar-m"><img src="https://img.shields.io/badge/GitHub-ayanmajumdar--m-0B1020?style=for-the-badge&logo=github&logoColor=E9E8F8" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/ayanmajumdar-m/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=8DB9F0" alt="LinkedIn" /></a>
+  <a href="mailto:krownayan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B1020?style=for-the-badge&logo=gmail&logoColor=F5B69E" alt="Email" /></a>
+  <a href="https://walras.net"><img src="https://img.shields.io/badge/Live_Project-Walras_Cloud-0B1020?style=for-the-badge&logo=cloudflare&logoColor=8DB9F0" alt="Walras Cloud" /></a>
+</p>
 
-I build web applications and infrastructure-focused products across frontend, backend and deployment workflows. My current work includes **Walras Cloud**, a VPS hosting platform, and **BSTC Wallet**, an Android Ethereum wallet developer preview.
+<img src="assets/title-about.svg" width="100%" alt="About" />
+<img src="assets/about-intro.svg" width="100%" alt="Full-Stack Developer and DevOps engineer building web products and infrastructure. B.Tech CSE expected mid-2028; Diploma CSE 2022 to 2024." />
 
-I am looking primarily for **remote junior full-time roles**, and secondarily for **freelance and contract work**.
+<img src="assets/title-work.svg" width="100%" alt="Selected work" />
 
-- **Location:** India
-- **Education:** B.Tech, Computer Science & Engineering — Brainware University (expected mid-2028)
-- **Previous education:** Diploma in Computer Science & Engineering — Brainware University (2022–2024)
+<a href="https://walras.net"><img src="assets/project-walras.svg" width="100%" alt="Walras Cloud — solo-built VPS hosting platform project using React, Node.js, Express, PostgreSQL, JWT and Docker. Deployed with Coolify behind Cloudflare. Dedicated server catalogue currently unavailable." /></a>
+<p align="center"><a href="https://walras.net">Live project</a> · <a href="https://github.com/ayanmajumdar-m/walras">Source repository</a></p>
 
-## Selected projects
+<a href="https://github.com/ayanmajumdar-m/BSTC"><img src="assets/project-bstc.svg" width="100%" alt="BSTC Wallet — Android Ethereum developer preview using Expo, React Native, Kotlin, Trust Wallet Core and viem. iOS module remains scaffolding." /></a>
+<p align="center"><a href="https://github.com/ayanmajumdar-m/BSTC">Source repository</a></p>
 
-### [Walras Cloud](https://walras.net) · [Source code](https://github.com/ayanmajumdar-m/walras)
+<img src="assets/title-toolkit.svg" width="100%" alt="Toolkit" />
+<img src="assets/tech-constellation.svg" width="100%" alt="Technology toolkit: TypeScript, JavaScript, React, React Native, Expo, Node.js, Express, PostgreSQL, Docker, Linux, Coolify and Cloudflare. Learning Kubernetes, CI/CD, Python, data science and AI." />
 
-A solo-built hosting platform project for virtual machines and dedicated-server listings, with a prepaid account balance. The repository contains a React frontend, Node.js/Express API, PostgreSQL integration, JWT authentication, KYC and payment routes, scheduled billing, an admin interface, and a multi-stage Docker build. Deployed with Coolify behind Cloudflare.
-
-**Dedicated servers:** a catalogue and related code are present, but the current project configuration marks the offering unavailable. Dedicated-server purchasing and provisioning are not presented as live features.
-
-### [BSTC Wallet](https://github.com/ayanmajumdar-m/BSTC)
-
-A solo-built React Native and Expo wallet project using TypeScript, Kotlin and Trust Wallet Core. The current Android work is an **Ethereum developer preview**: native wallet storage and signing use Trust Wallet Core, while viem provides Ethereum Mainnet and Sepolia connectivity and transaction preparation.
-
-Some non-Ethereum areas remain mocked or unavailable, and the iOS native module is still scaffolding. This is **not** presented as a complete multi-chain wallet.
-
-## Skills
-
-**Shipped**
-
-- **Frontend & mobile:** React, React Native, Expo
-- **Backend & language:** Node.js, Express, TypeScript
-- **Data:** PostgreSQL
-- **Infrastructure & deployment:** Docker, Linux, Coolify, Cloudflare
-
-**Learning**
-
-- Kubernetes
-- CI/CD pipelines
-- Python
-- Data science and AI
-
-## Job simulations & courses
-
-**Job simulations**
-
-- Commonwealth Bank — Intro to Data Science
-- British Airways — Engineering
-- Datacom — Software Development
-
-**Claude Academy**
-
-- Claude 101
-- AI Fluency for Builders
-
-## Contribution graph
-
-The contribution animation is generated from GitHub contribution activity by the repository's Actions workflow. The workflow refreshes the SVG daily and can also be run manually. On its first run, it replaces the clearly labelled pending graphic below with the generated graph.
-
+<img src="assets/title-commits.svg" width="100%" alt="Commit log" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/contribution-snake.svg" />
-  <img src="assets/contribution-snake.svg" width="100%" alt="GitHub contribution activity animation, generated by GitHub Actions." />
+  <img src="assets/contribution-snake.svg" width="100%" alt="GitHub contribution graph animation, generated daily by GitHub Actions after setup." />
 </picture>
 
-## Links
+<img src="assets/title-certifications.svg" width="100%" alt="Learning and certifications" />
+<img src="assets/learning-panel.svg" width="100%" alt="Job simulations: Commonwealth Bank Intro to Data Science, British Airways Engineering, Datacom Software Development. Courses: Claude 101 and AI Fluency for Builders." />
 
-- [GitHub](https://github.com/ayanmajumdar-m)
-- [LinkedIn](https://www.linkedin.com/in/ayanmajumdar-m/)
-- [Email](mailto:krownayan@gmail.com)
+<img src="assets/title-connect.svg" width="100%" alt="Connect" />
+<p align="center">
+  <a href="mailto:krownayan@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ayanmajumdar-m/">LinkedIn</a> · <a href="https://github.com/ayanmajumdar-m">GitHub</a> · <a href="https://walras.net">Walras Cloud</a>
+</p>
 
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ayan-footer-static.svg" />
-  <img src="assets/ayan-footer.svg" width="100%" alt="Ayan Majumdar — GitHub, LinkedIn and email." />
-</picture>
+<a href="https://github.com/ayanmajumdar-m"><img src="assets/ayan-footer.svg" width="100%" alt="Ayan Majumdar — Build, ship, improve." /></a>
