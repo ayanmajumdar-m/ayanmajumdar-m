@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-labelledby="pending-dark-title pending-dark-desc">
+  <title id="pending-dark-title">Contribution graph pending generation</title>
+  <desc id="pending-dark-desc">This is a labelled placeholder, not contribution data. The approved GitHub Actions workflow replaces it with the real contribution graph.</desc>
+  <rect x="1" y="1" width="898" height="148" rx="16" fill="#0B1020" stroke="#8DB9F0" stroke-opacity=".3"/>
+  <g fill="#E9E8F8" font-family="ui-sans-serif, system-ui, sans-serif" text-anchor="middle">
+    <text x="450" y="66" font-size="24" font-weight="600">Contribution graph pending</text>
+    <text x="450" y="101" font-size="16" fill="#9AA7C7">Not contribution data — awaiting the first successful Actions run</text>
+  </g>
+</svg>
