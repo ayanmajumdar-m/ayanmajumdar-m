@@ -1,1 +1,51 @@
+name: Generate contribution graph
 
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - .github/workflows/contribution-graph.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-graph
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+
+      - name: Generate contribution SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ayanmajumdar-m
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/contribution-snake.svg?color_snake=%23E08A68&color_dots=%23E8EBF4,%23D9E5F4,%23B5D1EE,%238DB9F0,%236E93C4
+            dist/contribution-snake-dark.svg?color_snake=%23F5B69E&color_dots=%23121A33,%231E2A4D,%234B6288,%238DB9F0,%23E9E8F8
+
+      - name: Commit generated contribution SVGs
+        run: |
+          mkdir -p assets
+          cp dist/contribution-snake.svg assets/contribution-snake.svg
+          cp dist/contribution-snake-dark.svg assets/contribution-snake-dark.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-snake.svg assets/contribution-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Contribution graph is already up to date."
+            exit 0
+          fi
+          git commit -m "chore: refresh contribution graph [skip ci]"
+          git push
