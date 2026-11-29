@@ -71,7 +71,7 @@ The contribution animation is generated from GitHub contribution activity by the
 - [GitHub](https://github.com/ayanmajumdar-m)
 - [LinkedIn](https://www.linkedin.com/in/ayanmajumdar-m/)
 - [Email](mailto:krownayan@gmail.com)
-- [Walras Cloud](https://walras.net)
+
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/ayan-footer-static.svg" />
